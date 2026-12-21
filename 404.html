@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="ko">
+  <meta charset="utf-8">
+  <title>Roar &amp; Pitch</title>
+  <script>
+    const base = "/roar-and-pitch-preview/";
+    const route = location.pathname + location.search + location.hash;
+    if (location.pathname.startsWith(base) && location.pathname !== base) {
+      location.replace(base + "#__roar_route=" + encodeURIComponent(route));
+    }
+  </script>
+  <a href="/roar-and-pitch-preview/">Roar &amp; Pitch 홈으로</a>
+</html>
